@@ -15,7 +15,7 @@ class Studi_Kasus_Ganjil_Genap {
             String result_Genap = "";
             String result_Ganjil = "";
 
-            for(int i = 0; i <= n; i++){
+            for(int i = 1; i <= n; i++){
                 if(i % 2 == 0){
                     result_Genap += i + " ";
                     jumlah_Genap++;
