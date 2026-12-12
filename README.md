@@ -1,2 +1,7 @@
-# this_What_I_Learn_In_Informatics_Engineering
-In this repository I will update what I learn and what code I've write when I'm as a student in Informatics majoring.
+# What I Learn in Informatics Engineering
+
+In this repository, I'll document what I learn and the code I write as an Informatics Engineering student.
+
+## About
+
+This repository serves as a personal archive of my coursework, coding exercises, lab assignments, and small experiments throughout my undergraduate studies in Informatics Engineering.
