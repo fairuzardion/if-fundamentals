@@ -1,0 +1,33 @@
+name: Java Compile Check
+
+on:
+  push:
+    branches: [ "main", "develop" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Compile all Java files
+        run: |
+          mkdir -p out
+          find . -name "*.java" > sources.txt
+          if [ -s sources.txt ]; then
+            javac -d out @sources.txt
+            echo "Berhasil compile semua file Java."
+          else
+            echo "Belum ada file .java untuk di-compile."
+          fi
