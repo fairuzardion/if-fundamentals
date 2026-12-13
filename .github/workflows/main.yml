@@ -16,18 +16,32 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: '21'
 
       - name: Compile all Java files
         run: |
+          set -e
           mkdir -p out
-          find . -name "*.java" > sources.txt
-          if [ -s sources.txt ]; then
-            javac -d out @sources.txt
-            echo "Berhasil compile semua file Java."
-          else
+          files=$(find . -name "*.java" | sort)
+          if [ -z "$files" ]; then
             echo "Belum ada file .java untuk di-compile."
+            exit 0
           fi
+
+          failed=0
+          while IFS= read -r file; do
+            tmp_out=$(mktemp -d)
+            if ! javac -d "$tmp_out" "$file"; then
+              echo "GAGAL compile: $file"
+              failed=1
+            fi
+            rm -rf "$tmp_out"
+          done <<< "$files"
+
+          if [ "$failed" -ne 0 ]; then
+            exit 1
+          fi
+          echo "Semua file Java berhasil di-compile."
