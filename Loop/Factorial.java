@@ -6,12 +6,17 @@ public class Factorial{
         Scanner scan = new Scanner(System.in);
         int input = scan.nextInt();
 
-        int result = 0;
+        if(input < 1){
+            System.out.println("Input harus lebih besar dari 0.");
+        } else{
+            
+        int result = 1;
 
-        for(int i = 0; i < input; i++){
+        for(int i = 1; i <= input; i++){
             result *= i;
         }
 
-        System.out.print("The factorial of" + n + " = " + result);
+        System.out.print("The factorial of: " + input + " is " + result);
+        }
     }
 }
