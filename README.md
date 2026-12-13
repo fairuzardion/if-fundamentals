@@ -7,3 +7,5 @@ In this repository, I'll document what I learn and the code I write as an Inform
 This repository serves as a personal archive of my coursework, coding exercises, lab assignments, and small experiments throughout my undergraduate studies in Informatics Engineering.
 
 But I write it in bahasa, later I will translate to English.
+
+
