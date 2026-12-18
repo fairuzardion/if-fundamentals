@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Debugging01 {
+public class Studi_Kasus_Ganjil_Genap_Array {
   public static void main(String args[]) {
     Scanner scan = new Scanner(System.in);
 
