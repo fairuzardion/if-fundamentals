@@ -23,5 +23,6 @@ public class Studi_Kasus_Palindrome_Angka {
     System.out.println("hasil dibalik: " + reverse);
     System.out.println("Status palindrome: " + (angka == reverse));
     
+    scan.close();
     }
 }
