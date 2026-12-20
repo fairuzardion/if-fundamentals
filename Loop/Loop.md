@@ -1,1 +1,0 @@
-In this directory I will share about looping in java when I studied in informatics engineering
