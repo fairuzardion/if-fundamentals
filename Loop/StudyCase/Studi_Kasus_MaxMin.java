@@ -20,9 +20,12 @@ public class Studi_Kasus_MaxMin {
             for(int i = 0; i < ArrInt.length; i++){
                 int fillArrInt = scan.nextInt();
                 ArrInt[i] = fillArrInt;
+            }
 
-                max = ArrInt[0];
-                min = ArrInt[0];
+            max = ArrInt[0];
+            min = ArrInt[0];
+            
+            for(int i = 0; i < ArrInt.length; i++){
 
                 if(ArrInt[i] > max){
                     max = ArrInt[i];
