@@ -9,7 +9,7 @@ public class Studi_Kasus_Palindrome_Angka {
     long angka = scan.nextLong();
 
     if(angka < 0){
-        System.out.println("Masukkan angka lebih dari 0.");
+        System.out.println("Angka tidak boleh negatif.");
         return;
     }
 

@@ -7,10 +7,10 @@ public class Palindrome{
         String input = scan.next();
         String temp = "";
 
-        for(int i = input.length(); i >= 0; i--){
+        for(int i = input.length() - 1; i >= 0; i--){
             temp += input.charAt(i);
         }
 
-        System.out.print((temp == input) ? "palindrome" : "not a palindrome");
+        System.out.print(temp.equals(input) ? "palindrome" : "not a palindrome");
     }
 }
