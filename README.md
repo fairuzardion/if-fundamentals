@@ -2,6 +2,8 @@
 
 In this repository, I'll document what I learn and the code I write as an Informatics Engineering student.
 
+I write all of this folder without using AI(Artifical Intellegence) LLM etc. , so this pure what I learn in informatics Engineering.
+
 ## About
 
 This repository serves as a personal archive of my coursework, coding exercises, lab assignments, and small experiments throughout my undergraduate studies in Informatics Engineering.
