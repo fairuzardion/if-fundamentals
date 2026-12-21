@@ -27,7 +27,7 @@ public class RPGFighter {
         String separator = "=======================================================================";
 
         System.out.println("=========================================================");
-        System.out.println("=====  Dibuat oleh Fairuz Raihan Ardion|1402026014  =====");
+        System.out.println("===========  https://github.com/fairuzardion  ===========");
         System.out.println("=================== RPG Level Fighter ===================");
         System.out.println("=========================================================");
 
