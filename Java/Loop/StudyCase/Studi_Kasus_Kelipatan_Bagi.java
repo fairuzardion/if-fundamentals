@@ -33,8 +33,6 @@ public class Studi_Kasus_Kelipatan_Bagi{
 
         if(jumlah_Kelipatan_Dari > 0){
             rata2 = (double)penampungKelipatan / jumlah_Kelipatan_Dari;
-        } else {
-            System.out.println(penampungKelipatan);
         }
 
         System.out.println("Kelipatan dari " + angka_Pembagi + " adalah: " + hasilKelipatan);

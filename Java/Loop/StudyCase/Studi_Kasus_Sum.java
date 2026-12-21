@@ -23,7 +23,7 @@ public class Studi_Kasus_Sum {
             if (isi_Angka > 0) {
                 result_Sum += isi_Angka;
                 jumlah_Positif++;
-            } else {
+            } else if (isi_Angka < 0) {
                 jumlah_Negatif++;
             }
         }
