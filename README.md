@@ -21,7 +21,10 @@ The notes are written in Bahasa Indonesia; an English translation will come late
 ## Contributing
 
 Pull requests are welcome, I will review and merge them.
+<<<<<<< HEAD
 
 ## Website
 
 Versi web ada di `docs/index.html`. Setelah mengubah catatan, jalankan `pip install markdown` lalu `python build.py`.
+=======
+>>>>>>> d6ad04b209efafd9b77eb393b5c82963f7184a34
