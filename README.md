@@ -1,5 +1,7 @@
 **THIS REPO IS NOT COMPLETE YET**
 
+All of you can be a contributor to this repo, just pull requests and I'll review and merge.
+
 # What I Learn in Informatics Engineering
 
 In this repository, I'll document what I learn and the code I write as an Informatics Engineering student.
