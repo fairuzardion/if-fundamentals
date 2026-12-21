@@ -1,4 +1,5 @@
 **THIS REPO IS NOT COMPLETE YET**
+(Repositori ini belum selesai, gua bakalan nulis semua code dan semua hal tentang programming yang gua pelajarin selama gua ada di jurusan Teknik Informatika).
 
 All of you can be a contributor to this repo, just pull requests and I'll review and merge.
 
