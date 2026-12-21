@@ -8,6 +8,7 @@ public class Studi_Kasus_Factorial{
 
         if(n < 1){
             System.out.print("input minimal bernilai 1.");
+            return;
         }
 
         long hasil = 1;

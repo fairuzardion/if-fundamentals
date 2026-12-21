@@ -1,4 +1,3 @@
-package Basic;
 import java.util.Scanner;
 
 public class Factorial{
@@ -7,17 +6,16 @@ public class Factorial{
         Scanner scan = new Scanner(System.in);
         int input = scan.nextInt();
 
-        if(input < 1){
-            System.out.println("Input harus lebih besar dari 0.");
+        if(input < 0 || input > 20){
+            System.out.println("Input harus antara 0 sampai 20.");
         } else{
-            
-        int result = 1;
+            long result = 1;
 
-        for(int i = 1; i <= input; i++){
-            result *= i;
-        }
+            for(int i = 1; i <= input; i++){
+                result *= i;
+            }
 
-        System.out.print("The factorial of: " + input + " is " + result);
+            System.out.print("The factorial of: " + input + " is " + result);
         }
     }
 }
