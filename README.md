@@ -1,5 +1,6 @@
 **THIS REPO IS NOT COMPLETE YET**
 (Repositori ini belum selesai, gua bakalan nulis semua code dan semua hal tentang programming yang gua pelajarin selama gua ada di jurusan Teknik Informatika).
+_**The code comes from my own study; AI was used to help tidy up the code and write the notes.**_
 
 All of you can be a contributor to this repo, just pull requests and I'll review and merge.
 
@@ -7,7 +8,6 @@ All of you can be a contributor to this repo, just pull requests and I'll review
 
 In this repository, I'll document what I learn and the code I write as an Informatics Engineering student.
 
-The code comes from my own study; AI was used to help tidy up the code and write the notes.
 
 ## About
 
