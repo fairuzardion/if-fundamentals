@@ -22,5 +22,4 @@ The notes are written in Bahasa Indonesia; an English translation will come late
 ## Contributing
 
 Pull requests are welcome, I will review and merge them.
-<<<<<<< HEAD
 
