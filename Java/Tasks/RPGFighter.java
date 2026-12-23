@@ -13,7 +13,7 @@ public class RPGFighter {
             {"Piercing Arrow", "Arrow Rain", "Divine Shot"}
         };
         int[] skillDamages = {100, 400, 800};
-        int[] expPotion = {100, 200}; // bonus Exp Potion setelah ronde 1 dan 2
+        int[] expPotion = {100, 200}; 
 
         String[][] monsterNames = {
             {"Slime", "Goblin", "Wolf"},
