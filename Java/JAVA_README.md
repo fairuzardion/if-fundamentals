@@ -1,6 +1,6 @@
 # Java
 
-## Materi (urutan belajar yang disarankan)
+## Materi (urutan belajar)
 
 1. [Variable](Variable/Variable.md)
 2. [Data Types](DataTypes/DataTypes.md)
